@@ -1,0 +1,76 @@
+{
+  "categories": [
+    {
+      "name": "Programming",
+      "skills": [
+        "Python",
+        "C",
+        "C++",
+        "JavaScript",
+        "R",
+        "Flask",
+        "Django",
+        "Node.js",
+        "React.js",
+        "Java",
+        "CSS",
+        "TypeScript",
+        "Shell Scripting"
+      ]
+    },
+    {
+      "name": "Data Science & ML",
+      "skills": [
+        "PyTorch",
+        "TensorFlow",
+        "Llama-index",
+        "LangChain",
+        "Power BI",
+        "Tableau",
+        "OpenCV",
+        "NumPy",
+        "Pandas"
+      ]
+    },
+    {
+      "name": "Development & DevOps",
+      "skills": [
+        "Flask",
+        "Django",
+        "AWS",
+        "Docker",
+        "Git",
+        "Kubernetes",
+        "Azure",
+        "Grafana",
+        "Splunk",
+        "GCP",
+        "Jenkins",
+        "REST API"
+      ]
+    },
+    {
+      "name": "Databases & Operating Systems",
+      "skills": [
+        "MySQL",
+        "NoSQL",
+        "SQL",
+        "MongoDB",
+        "Snowflake",
+        "Windows",
+        "Linux",
+        "MacOS",
+        "Ubuntu"
+      ]
+    },
+    {
+      "name": "Testing & Automation",
+      "skills": [
+        "Pytest",
+        "Unittest",
+        "Selenium",
+        "Postman"
+      ]
+    }
+  ]
+}

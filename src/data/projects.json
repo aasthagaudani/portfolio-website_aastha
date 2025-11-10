@@ -1,0 +1,43 @@
+[
+  {
+    "id": 1,
+    "title": "ShopSync",
+    "description": "A full stack web application that streamlines product discovery by aggregating and comparing prices across multiple platforms.",
+    "highlights": [
+      "Built a full stack web application using Django to streamline product discovery, reducing search time from 30 min to < 1 min by aggregating and comparing prices through web scraping and API integration following security best practices.",
+      "Implemented secure authentication workflows and NoSQL data storage with Firebase, strengthening data protection; optimized session management with cookies for seamless user experience with agile methodology throughout SDLC."
+    ],
+    "technologies": ["Django", "Python", "Firebase", "NoSQL", "Web Scraping", "REST API", "Authentication"],
+    "githubUrl": "",
+    "liveUrl": "",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "title": "NewsAI",
+    "description": "An intelligent news aggregation platform with NLP-powered article processing, clustering, and AI-driven summarization.",
+    "highlights": [
+      "Built a real-time NLP pipeline to ingest and process articles, generating vector embeddings using Word2Vec and GloVe.",
+      "Optimized clustering models to automatically group related topics, improving information retrieval and user navigation.",
+      "Integrated LLM-driven summarization and context extraction into a scalable MongoDB NoSQL architecture, enabling fast retrieval of queries, embeddings and AI insights, supporting analytics dashboards and decision making tools."
+    ],
+    "technologies": ["Python", "NLP", "Word2Vec", "GloVe", "MongoDB", "LLM", "Machine Learning", "NoSQL"],
+    "githubUrl": "",
+    "liveUrl": "",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "title": "StratusStore",
+    "description": "A distributed key-value storage system designed for high availability, fault tolerance, and low-latency operations.",
+    "highlights": [
+      "Developed a distributed key-value storage system in Java leveraging consistent hashing and data replication to ensure high availability and resilience to node failures with scalability using multithreaded TCP request handling.",
+      "Achieved sub-100ms query latency with 1k+ concurrent client connections, improving user responsiveness.",
+      "Deployed on Azure App Service with Docker containers and Terraform for scalable, fault-tolerant operations."
+    ],
+    "technologies": ["Java", "Distributed Systems", "Docker", "Azure", "Terraform", "Multithreading", "TCP"],
+    "githubUrl": "",
+    "liveUrl": "",
+    "featured": true
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "degree": "Master of Computer Science",
+    "school": "North Carolina State University",
+    "location": "Raleigh, NC",
+    "graduationDate": "Expected May 2026",
+    "gpa": "",
+    "relevantCourses": []
+  },
+  {
+    "id": 2,
+    "degree": "Bachelor of Technology in Computer Science and Engineering",
+    "school": "School of Engineering and Applied Science (SEAS), Ahmedabad University",
+    "location": "Gujarat, India",
+    "graduationDate": "May 2024",
+    "gpa": "",
+    "relevantCourses": []
+  }
+]

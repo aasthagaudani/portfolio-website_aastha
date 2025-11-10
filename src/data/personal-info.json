@@ -1,0 +1,20 @@
+{
+  "name": "Aastha Gaudani",
+  "tagline": "Software Engineer & ML Enthusiast",
+  "shortBio": "Master's student passionate about building scalable systems and intelligent solutions",
+  "bio": "I'm a Master's student in Computer Science at NC State University with a passion for Machine Learning and Software Engineering. Currently working as a Research Assistant at Sozzani Lab, I specialize in building scalable ML pipelines and distributed systems. My experience spans from developing AI-powered applications to optimizing large-scale data processing workflows. I'm driven by the challenge of solving complex problems and creating impactful technology.",
+  "contact": {
+    "email": "gaudaniaastha@gmail.com",
+    "phone": "(919) 618-9074",
+    "github": "",
+    "linkedin": "",
+    "location": "Raleigh, NC"
+  },
+  "interests": [
+    "Machine Learning",
+    "Software Engineering",
+    "Distributed Systems",
+    "Cloud Computing",
+    "Data Science"
+  ]
+}

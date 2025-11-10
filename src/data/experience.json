@@ -1,0 +1,59 @@
+[
+  {
+    "id": 1,
+    "title": "Software Engineering Intern",
+    "company": "Banc 365",
+    "location": "San Antonio, TX",
+    "duration": "June 2025 – Present",
+    "startDate": "2025-06",
+    "endDate": "Present",
+    "description": [
+      "Engineered a microservices based automation pipeline with REST APIs and CI/CD enabling Golang versioned review.",
+      "Built a human-in-the-loop automation pipeline with CI/CD integration using GitHub Actions, reducing manual effort by 80% while enabling continuous updates, version control, and review checkpoints for accuracy and compliance in Go.",
+      "Deployed and maintained trading algorithm on AWS EC2 with monitoring, raising backtested performance by 7%."
+    ],
+    "technologies": ["Golang", "REST API", "CI/CD", "GitHub Actions", "AWS EC2", "Microservices"]
+  },
+  {
+    "id": 2,
+    "title": "Research Assistant",
+    "company": "Sozzani Lab, NC State University",
+    "location": "Raleigh, NC",
+    "duration": "March 2025 – Present",
+    "startDate": "2025-03",
+    "endDate": "Present",
+    "description": [
+      "Developed scalable machine learning pipelines in Unix environment for large scale single cell data processing 100k+ cell profiles with transformer architecture, optimized data structure for downstream analysis by parallel processing.",
+      "Enhanced dense graph workflows, reducing analysis runtime by 30% enabling clustering and variance assessment."
+    ],
+    "technologies": ["Python", "Machine Learning", "Transformers", "Unix", "Parallel Processing", "Graph Analysis"]
+  },
+  {
+    "id": 3,
+    "title": "Machine Learning Intern",
+    "company": "Indian Space Research Organisation (ISRO)",
+    "location": "India",
+    "duration": "May 2023 – Aug 2023",
+    "startDate": "2023-05",
+    "endDate": "2023-08",
+    "description": [
+      "Developed a PyTorch-based Vision Transformer for semantic segmentation of road networks, achieving 97.4% accuracy.",
+      "Enhanced large-scale geospatial data analysis workflows with advanced change detection on satellite imagery, reducing manual GIS mapping effort by 40% and enabling data driven infrastructure planning by using distributed systems."
+    ],
+    "technologies": ["PyTorch", "Vision Transformer", "Computer Vision", "GIS", "Distributed Systems", "Satellite Imagery"]
+  },
+  {
+    "id": 4,
+    "title": "Software Development Intern",
+    "company": "Kshatra Infotech PVT LTD",
+    "location": "India",
+    "duration": "Dec 2022 – Jan 2023",
+    "startDate": "2022-12",
+    "endDate": "2023-01",
+    "description": [
+      "Engineered, designed and high-performance RESTful APIs with FastAPI, asyncio, and aiohttp, reducing latency by 27% and significantly improving throughput under load and stability when tested in distributed system for 200+ sessions.",
+      "Containerized FastAPI services with Docker, deployed on AWS EKS via Kubernetes, Terraform and validated stability."
+    ],
+    "technologies": ["FastAPI", "Python", "asyncio", "Docker", "Kubernetes", "AWS EKS", "Terraform", "REST API"]
+  }
+]
